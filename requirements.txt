@@ -1,0 +1,9 @@
+# Install CPU-only PyTorch first (recommended) to avoid downloading CUDA build:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# then:
+#   pip install -r requirements.txt
+
+ultralytics>=8.1
+opencv-python>=4.8
+numpy>=1.24
+lap>=0.5.12   # required for ByteTrack multi-object tracking
